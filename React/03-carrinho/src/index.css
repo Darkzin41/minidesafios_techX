@@ -1,0 +1,4 @@
+/* Carrega a base, os componentes e os utilitários do Tailwind. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
