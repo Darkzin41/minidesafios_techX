@@ -2,7 +2,7 @@
 
 [Entrega no GitHub](https://github.com/Darkzin41/minidesafios_techX/tree/main/React/08-portfolio-final)
 
-**Deploy no Netlify** em preparação.
+[Portfólio publicado no Netlify](https://regal-quokka-2620cf.netlify.app)
 
 ## Execução local
 
